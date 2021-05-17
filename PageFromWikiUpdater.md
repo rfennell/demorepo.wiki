@@ -1,48 +1,15 @@
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
+Header
 ---
 # Release notes
-**Build Number**  : 1.25.4
-**Build started** : Sun May 16 2021 20:31:43 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/heads/main
+**Build Number**  : 1.26.1
+**Build started** : Mon May 17 2021 08:26:27 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/pull/1011/merge
 
 ### Associated work items
 None
 
 ### Associated commits
 * **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
