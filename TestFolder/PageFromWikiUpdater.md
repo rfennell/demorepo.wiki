@@ -1,9 +1,9 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.26.2
-**Build started** : Mon May 17 2021 08:53:40 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/heads/main
+**Build Number**  : 1.27.1
+**Build started** : Fri Nov 12 2021 10:09:25 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/pull/1139/merge
 
 ### Associated work items
 None
