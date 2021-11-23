@@ -1,63 +1,14 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.27.5
-**Build started** : Fri Nov 12 2021 13:21:38 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/heads/main
+**Build Number**  : 1.28.1
+**Build started** : Tue Nov 23 2021 11:37:51 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/pull/1152/merge
 
 ### Associated work items
 None
 
 ### Associated commits
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
 * **ID undefined ** undefined
 
 ---
