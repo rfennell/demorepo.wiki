@@ -1,34 +1,15 @@
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
+Header
 ---
 # Release notes
-**Build Number**  : 1.29.4
-**Build started** : Mon Jan 31 2022 16:26:48 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/heads/main
+**Build Number**  : 1.30.1
+**Build started** : Tue Feb 01 2022 09:02:32 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/pull/1217/merge
 
 ### Associated work items
 None
 
 ### Associated commits
 * **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
