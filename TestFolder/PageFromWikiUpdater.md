@@ -1,14 +1,24 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.30.1
-**Build started** : Tue Feb 01 2022 09:02:32 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/pull/1217/merge
+**Build Number**  : 1.30.2
+**Build started** : Tue Feb 01 2022 09:48:07 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/heads/main
 
 ### Associated work items
 None
 
 ### Associated commits
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
 * **ID undefined ** undefined
 
 ---
