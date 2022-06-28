@@ -1,23 +1,14 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.34.6
-**Build started** : Wed Apr 13 2022 09:04:45 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/heads/main
+**Build Number**  : 1.35.2
+**Build started** : Tue Jun 28 2022 13:35:04 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/pull/1303/merge
 
 ### Associated work items
 None
 
 ### Associated commits
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
 * **ID undefined ** undefined
 * **ID undefined ** undefined
 
