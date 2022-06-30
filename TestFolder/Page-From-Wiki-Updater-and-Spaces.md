@@ -1,9 +1,9 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.36.1
-**Build started** : Thu Jun 30 2022 17:06:43 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/pull/1305/merge
+**Build Number**  : 1.36.2
+**Build started** : Thu Jun 30 2022 17:18:27 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/heads/main
 
 ### Associated work items
 None
