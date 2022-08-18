@@ -1,8 +1,8 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.38.3
-**Build started** : Wed Aug 17 2022 17:39:08 GMT+0000 (Coordinated Universal Time)
+**Build Number**  : 1.39.3
+**Build started** : Thu Aug 18 2022 07:15:10 GMT+0000 (Coordinated Universal Time)
 **Source Branch** : refs/heads/main
 
 ### Associated work items
