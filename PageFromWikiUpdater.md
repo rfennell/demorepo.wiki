@@ -1,4 +1,6 @@
-Header
+[[_TOC_]]---
+This is more test that has been added to the end of the file
+message: 'Append from Release - $(Release.ReleaseName)'Header
 ---
 # Release notes
 **Build Number**  : 1.41.1
