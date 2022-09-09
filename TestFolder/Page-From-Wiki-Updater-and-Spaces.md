@@ -1,9 +1,9 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.40.1
-**Build started** : Thu Aug 18 2022 13:36:55 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/heads/main
+**Build Number**  : 1.41.1
+**Build started** : Fri Sep 09 2022 10:51:07 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/pull/1337/merge
 
 ### Associated work items
 None
