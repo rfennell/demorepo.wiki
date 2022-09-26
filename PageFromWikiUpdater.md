@@ -1,13 +1,9 @@
-[[_TOC_]]
-
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
+Header
 ---
 # Release notes
-**Build Number**  : 1.43.5
-**Build started** : Mon Sep 26 2022 14:30:53 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/pull/1352/merge
+**Build Number**  : 1.43.6
+**Build started** : Mon Sep 26 2022 14:47:15 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/heads/main
 
 ### Associated work items
 None
@@ -18,6 +14,4 @@ None
 * **ID undefined ** undefined
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
