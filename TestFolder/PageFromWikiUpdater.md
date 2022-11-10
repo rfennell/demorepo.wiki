@@ -1,14 +1,17 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.45.1
-**Build started** : Thu Nov 10 2022 16:09:11 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/pull/1377/merge
+**Build Number**  : 1.45.2
+**Build started** : Thu Nov 10 2022 16:29:58 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/heads/main
 
 ### Associated work items
 None
 
 ### Associated commits
+* **ID undefined ** undefined
+* **ID undefined ** undefined
+* **ID undefined ** undefined
 * **ID undefined ** undefined
 
 ---
