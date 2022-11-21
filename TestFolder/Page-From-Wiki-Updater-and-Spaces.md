@@ -1,38 +1,14 @@
 Header
 ---
 # Release notes
-**Build Number**  : 1.47.3
-**Build started** : Sun Nov 20 2022 22:17:08 GMT+0000 (Coordinated Universal Time)
-**Source Branch** : refs/heads/main
+**Build Number**  : 1.47.4
+**Build started** : Mon Nov 21 2022 09:10:16 GMT+0000 (Coordinated Universal Time)
+**Source Branch** : refs/pull/1407/merge
 
 ### Associated work items
 None
 
 ### Associated commits
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
-* **ID undefined ** undefined
 * **ID undefined ** undefined
 * **ID undefined ** undefined
 * **ID undefined ** undefined
