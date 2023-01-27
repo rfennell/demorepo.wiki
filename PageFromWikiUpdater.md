@@ -1,17 +1,13 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 10643
+**Build Number**: 10646
 **Build Trigger PR Number**: 1469
 
 # Global list of WI (0)
 
 # Global list of CS (1)
 ### Associated commits  (only shown if CS) 
-* ** ID92ae6c71f11dda4d0fb969083646b1d710e8ed1e**
+* ** ID4f0f06f9df4f3c68b74081ce57dc5637c0850558**
   -  **Message:** Bump simple-git in /Extensions/WikiUpdater/WikiFolderUpdaterTask
 
 Bumps [simple-git](https://github.com/steveukx/git-js/tree/HEAD/simple-git) from 3.15.1 to 3.16.0.
@@ -29,6 +25,4 @@ Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
   -  **Commited by:** dependabot[bot]
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
