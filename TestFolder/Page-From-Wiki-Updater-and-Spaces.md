@@ -1,14 +1,14 @@
 Header
 ---
-**Build Number**: 10703
-**Build Trigger PR Number**: 
+**Build Number**: 10794
+**Build Trigger PR Number**: 1504
 
 # Global list of WI (0)
 
 # Global list of CS (1)
 ### Associated commits  (only shown if CS) 
-* ** ID6b7059ed94faa2e0105fe4ad9b4784bbb7ff472d**
-  -  **Message:** Documentation update (#1472)
+* ** IDad8000dc09295b096e5e2267240c31a75f4342e6**
+  -  **Message:** Swap method to send Tweet to use Logic App
   -  **Commited by:** rfennell
 
 ---
