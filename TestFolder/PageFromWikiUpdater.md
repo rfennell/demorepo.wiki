@@ -1,13 +1,13 @@
 Header
 ---
-**Build Number**: 10959
+**Build Number**: 10975
 **Build Trigger PR Number**: 1535
 
 # Global list of WI (0)
 
 # Global list of CS (1)
 ### Associated commits  (only shown if CS) 
-* ** ID8a03c4063e6aeb98629c087f701e902ceb459684**
+* ** IDf533a89ea64248e9b3c3d009883e2b373e69cada**
   -  **Message:** Bump semver in /Extensions/WikiUpdater/WikiFolderUpdaterTask
 
 Bumps [semver](https://github.com/npm/node-semver) from 5.7.1 to 5.7.2.
