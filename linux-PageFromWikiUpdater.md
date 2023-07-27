@@ -1,16 +1,16 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 11011
+**Build Number**: 11012
 **Build Trigger PR Number**: 1545
 
 # Global list of WI (0)
 
-# Global list of CS (10)
+# Global list of CS (11)
 ### Associated commits  (only shown if CS) 
+* ** ID91f06a2bee3da7e04cc198e827695544d79668b2**
+  -  **Message:** Try pull with --rebase
+  -  **Commited by:** rfennell
+
 * ** ID5e09ea3130675d0f970eacbb0422f7604b26589d**
   -  **Message:** Typo
   -  **Commited by:** rfennell
@@ -52,6 +52,4 @@ message: 'Append from Release - $(Release.ReleaseName)'Header
   -  **Commited by:** rfennell
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
