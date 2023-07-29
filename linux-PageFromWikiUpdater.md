@@ -1,10 +1,6 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 11015
+**Build Number**: 11016
 **Build Trigger PR Number**: 1545
 
 # Global list of WI (0)
@@ -68,6 +64,4 @@ message: 'Append from Release - $(Release.ReleaseName)'Header
   -  **Commited by:** rfennell
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
