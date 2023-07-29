@@ -1,77 +1,78 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
-
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 11016
-**Build Trigger PR Number**: 1545
+**Build Number**: 11017
+**Build Trigger PR Number**: 
 
 # Global list of WI (0)
 
-# Global list of CS (14)
+# Global list of CS (4)
 ### Associated commits  (only shown if CS) 
-* ** ID8a5357fdec80c9f9a10b0ae394f3f548fe566839**
-  -  **Message:** Documentation update
+* ** IDf7d42b6c0689d64df586bc698ee75ffd3ade7f6f**
+  -  **Message:** Add the option to rebase as opposed to a pull prior to a push if the WIKI updaters need to retry (#1545)
+
+* Fixes #1544
   -  **Commited by:** rfennell
 
-* ** IDfefaab9cd21d1d902cba8c1f5bc57d09bc0d5401**
-  -  **Message:** Fix branch name
-  -  **Commited by:** rfennell
+* ** ID70073f554776d99a3f24921a7c3fe6724253172e**
+  -  **Message:** Bump xml2js and chai-xml in /Extensions/FileUtilities/XmlFileUpdateTask (#1538)
 
-* ** ID0c01256699da27863140b01c30ced8400847642a**
-  -  **Message:** Add branch logic
-  -  **Commited by:** rfennell
+Bumps [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) to 0.5.0 and updates ancestor dependency [chai-xml](https://github.com/krampstudio/chai-xml). These dependencies need to be updated together.
+
+
+Updates &#x60;xml2js&#x60; from 0.4.23 to 0.5.0
+- [Commits](https://github.com/Leonidas-from-XIV/node-xml2js/commits/0.5.0)
+
+Updates &#x60;chai-xml&#x60; from 0.4.0 to 0.4.1
+- [Release notes](https://github.com/krampstudio/chai-xml/releases)
+- [Commits](https://github.com/krampstudio/chai-xml/compare/0.4.0...0.4.1)
+
+---
+updated-dependencies:
+- dependency-name: xml2js
+  dependency-type: indirect
+- dependency-name: chai-xml
+  dependency-type: direct:development
+...
+
+Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+  -  **Commited by:** dependabot[bot]
 
-* ** ID91f06a2bee3da7e04cc198e827695544d79668b2**
-  -  **Message:** Try pull with --rebase
-  -  **Commited by:** rfennell
+* ** ID75f9c5cda93242a84a9b8076e8afda60b513e7e2**
+  -  **Message:** Bump semver in /Extensions/WikiPDFExport/WikiPDFExportTask (#1530)
 
-* ** ID5e09ea3130675d0f970eacbb0422f7604b26589d**
-  -  **Message:** Typo
-  -  **Commited by:** rfennell
+Bumps [semver](https://github.com/npm/node-semver) from 5.7.1 to 5.7.2.
+- [Release notes](https://github.com/npm/node-semver/releases)
+- [Changelog](https://github.com/npm/node-semver/blob/v5.7.2/CHANGELOG.md)
+- [Commits](https://github.com/npm/node-semver/compare/v5.7.1...v5.7.2)
+
+---
+updated-dependencies:
+- dependency-name: semver
+  dependency-type: indirect
+...
+
+Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+  -  **Commited by:** dependabot[bot]
 
-* ** ID3785f391f5bf0217453300f53c6ae9e6dfbfdc09**
-  -  **Message:** More parallelisation
-  -  **Commited by:** rfennell
+* ** IDb12e40c4d9de49679d053bfb6bace63be3e31500**
+  -  **Message:** Bump semver (#1531)
 
-* ** ID59a29889f9a1cb0b9dd48812a8296b89e2200719**
-  -  **Message:** Swap to rebase in tests
-  -  **Commited by:** rfennell
-
-* ** ID69566d57541f2e3d27378316aa2ad73fc57732cd**
-  -  **Message:** Improve logging
-  -  **Commited by:** rfennell
-
-* ** ID5d6753b502e07c174e6b7d02860e3ebb64c713bf**
-  -  **Message:** Swap to Rebase
-  -  **Commited by:** rfennell
-
-* ** ID91ba813dee42c9f569000441c01c4f354da386ec**
-  -  **Message:** Indents
-  -  **Commited by:** rfennell
-
-* ** IDcf051c14f97cf1a12aeda0f2b144ebe77d82c2fd**
-  -  **Message:** Add more cross plat tests
-  -  **Commited by:** rfennell
-
-* ** IDcc48cf8a15132bd1819fc61e3f0380ca59074c23**
-  -  **Message:** Alter dependancy
-  -  **Commited by:** rfennell
-
-* ** IDab4e06016fdfc53f01e643bcc59d0c345a8a6f59**
-  -  **Message:** Add cross platform tests
-  -  **Commited by:** rfennell
-
-* ** IDc1f9dd149c4b3289ae39e4d4a797392e3dad0b61**
-  -  **Message:** Fixes #1544
-  -  **Commited by:** rfennell
+Bumps [semver](https://github.com/npm/node-semver) from 5.7.1 to 5.7.2.
+- [Release notes](https://github.com/npm/node-semver/releases)
+- [Changelog](https://github.com/npm/node-semver/blob/v5.7.2/CHANGELOG.md)
+- [Commits](https://github.com/npm/node-semver/compare/v5.7.1...v5.7.2)
+
+---
+updated-dependencies:
+- dependency-name: semver
+  dependency-type: indirect
+...
+
+Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+  -  **Commited by:** dependabot[bot]
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
