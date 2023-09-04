@@ -25,4 +25,6 @@ In this PR I&#x27;ve fixed the message
   -  **Commited by:** SDP190
 
 ---
-Footer
+Footer---
+This is more test that has been added to the end of the file
+message: 'Append from Release - $(Release.ReleaseName)'
