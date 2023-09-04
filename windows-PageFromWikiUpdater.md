@@ -1,8 +1,4 @@
-[[_TOC_]]
-
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
+Header
 ---
 **Build Number**: 11063
 **Build Trigger PR Number**: 
@@ -29,6 +25,4 @@ In this PR I&#x27;ve fixed the message
   -  **Commited by:** SDP190
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
