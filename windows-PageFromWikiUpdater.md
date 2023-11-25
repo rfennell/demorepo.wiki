@@ -1,58 +1,40 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 11087
-**Build Trigger PR Number**: 1570
+**Build Number**: 11088
+**Build Trigger PR Number**: 
 
 # Global list of WI (0)
 
-# Global list of CS (10)
+# Global list of CS (3)
 ### Associated commits  (only shown if CS) 
-* ** IDdbe244992a3789e2d9a8b05c35cc9692a542c09d**
-  -  **Message:** Fix
-  -  **Commited by:** rfennell
+* ** IDa3b5bbfca1cba8dfa9e818e3017e3e3b2e1db40a**
+  -  **Message:** Adds more logging and null check to WIKI Updater (#1570)
 
-* ** IDef95bd9de1f2a09acc2190cc934805855463ab1a**
-  -  **Message:** Fix broken privacy statement
-  -  **Commited by:** rfennell
-
-* ** ID4ab018dd9cf00579cdb3e73c7683badc8c42bc6f**
-  -  **Message:** Add null checks to wiki updated
+* Add a Codespaces defintion with sensible extensions
+* Add more logging on content loading a null check on the content string
 #1569
   -  **Commited by:** rfennell
 
-* ** ID14eb6463a20f379bc413adea1633ab6d637cf607**
-  -  **Message:** Add logging
-  -  **Commited by:** rfennell
+* ** IDaa1b2d89a5548b64cfd6f32231dca19f11dd3eeb**
+  -  **Message:** fix: reenable vscode debug stepping (#1560)
 
-* ** IDfe48afab18c9c3705769f484ac45138190eec1b1**
-  -  **Message:** Change startup commands
-  -  **Commited by:** rfennell
+* fix: correct program and cwd props in launch.json for VSCode debugging
+* fix: set tsconfig srcRoot so debug stepping works. The files are moved as part of &#x60;npm run build&#x60; so
+the sources in the .js.maps needs to be set accordingly, which is what the sourceRoot property does here.
+* docs: update readme to match new launch.json
+* fix: add payloadFile arg to json to match readme launch.json
+* fix: match readme to actual launch.json again
+
+---------
+
+Co-authored-by: Stan Stanislaus &lt;stan.stanislaus@steffesgroup.com&gt;
+  -  **Commited by:** Stan-Stani
 
-* ** IDc08beb8bc719efc1ede25c7402144255274016e9**
-  -  **Message:** Add pwsh to the container
-  -  **Commited by:** rfennell
+* ** ID5d3b186985ef0a73f1cd69d419fb30d69ed1e573**
+  -  **Message:** Update readme.md (#1558)
 
-* ** ID719ad094ac24743399654bad1924e258eb7a8434**
-  -  **Message:** Removed depricated extension
-  -  **Commited by:** rfennell
-
-* ** ID738808124e27be62df5ad41f7f81827cfc40e3d7**
-  -  **Message:** Add extensions to the codespace
-  -  **Commited by:** rfennell
-
-* ** IDb253e5bc0f1dcc3a4d3336c88c710ae75514fb9e**
-  -  **Message:** add codespace
-  -  **Commited by:** rfennell
-
-* ** IDd65eb71edad20670ce5ea767c5624314c9a47555**
-  -  **Message:** commit one
-  -  **Commited by:** rfennell
+fix: correct typo in launch.json
+  -  **Commited by:** Stan-Stani
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
