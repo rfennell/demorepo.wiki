@@ -1,28 +1,52 @@
 Header
 ---
-**Build Number**: 11063
-**Build Trigger PR Number**: 
+**Build Number**: 11087
+**Build Trigger PR Number**: 1570
 
 # Global list of WI (0)
 
-# Global list of CS (2)
+# Global list of CS (10)
 ### Associated commits  (only shown if CS) 
-* ** ID1b9b1ceee3d024174af988c06c7ab81059f850ed**
-  -  **Message:** Add a privacy statement to all supported extensions (#1549)
-
-* Add a privacy statement to all supported extensions
+* ** IDdbe244992a3789e2d9a8b05c35cc9692a542c09d**
+  -  **Message:** Fix
   -  **Commited by:** rfennell
 
-* ** ID893e9fafcdb806504dca046163e090efe98aad19**
-  -  **Message:** XPlatGenerateReleaseNotesTask: Fix log message about deployments found (#1546)
+* ** IDef95bd9de1f2a09acc2190cc934805855463ab1a**
+  -  **Message:** Fix broken privacy statement
+  -  **Commited by:** rfennell
 
-* Fix log message about deployments found
-
-The current log message pretends to log the released but its actually logging the deployment id which is different, It causes confusion when debugging the logs, 
-In this PR I&#x27;ve fixed the message
-
-* further fix for log msg
-  -  **Commited by:** SDP190
+* ** ID4ab018dd9cf00579cdb3e73c7683badc8c42bc6f**
+  -  **Message:** Add null checks to wiki updated
+#1569
+  -  **Commited by:** rfennell
+
+* ** ID14eb6463a20f379bc413adea1633ab6d637cf607**
+  -  **Message:** Add logging
+  -  **Commited by:** rfennell
+
+* ** IDfe48afab18c9c3705769f484ac45138190eec1b1**
+  -  **Message:** Change startup commands
+  -  **Commited by:** rfennell
+
+* ** IDc08beb8bc719efc1ede25c7402144255274016e9**
+  -  **Message:** Add pwsh to the container
+  -  **Commited by:** rfennell
+
+* ** ID719ad094ac24743399654bad1924e258eb7a8434**
+  -  **Message:** Removed depricated extension
+  -  **Commited by:** rfennell
+
+* ** ID738808124e27be62df5ad41f7f81827cfc40e3d7**
+  -  **Message:** Add extensions to the codespace
+  -  **Commited by:** rfennell
+
+* ** IDb253e5bc0f1dcc3a4d3336c88c710ae75514fb9e**
+  -  **Message:** add codespace
+  -  **Commited by:** rfennell
+
+* ** IDd65eb71edad20670ce5ea767c5624314c9a47555**
+  -  **Message:** commit one
+  -  **Commited by:** rfennell
 
 ---
 Footer
