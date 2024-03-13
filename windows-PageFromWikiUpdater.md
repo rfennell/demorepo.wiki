@@ -28,6 +28,4 @@ Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
   -  **Commited by:** dependabot[bot]
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
