@@ -1,8 +1,4 @@
-[[_TOC_]]
-
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
+Header
 ---
 **Build Number**: 11329
 **Build Trigger PR Number**: 1636
@@ -21,27 +17,11 @@ message: 'Append from Release - $(Release.ReleaseName)'Header
 
 * ** ID6d9e2671c5f4b562f9c128411f9921c5ddb17b86**
   -  **Message:** Fix rimraf syntax
-Update pipeline task version
   -  **Commited by:** rfennell
 
 * ** ID8a83a2242cca2cf1a1c45bfdfcbaf14c7f7dffb3**
   -  **Message:** Bump rimraf in /Extensions/WikiUpdater/WikiFolderUpdaterTask
-
-Bumps [rimraf](https://github.com/isaacs/rimraf) from 3.0.2 to 5.0.5.
-- [Changelog](https://github.com/isaacs/rimraf/blob/main/CHANGELOG.md)
-- [Commits](https://github.com/isaacs/rimraf/compare/v3.0.2...v5.0.5)
-
----
-updated-dependencies:
-- dependency-name: rimraf
-  dependency-type: direct:production
-  update-type: version-update:semver-major
-...
-
-Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
   -  **Commited by:** dependabot[bot]
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
