@@ -1,22 +1,16 @@
 Header
 ---
-**Build Number**: 11798
-**Build Trigger PR Number**: 1783
+**Build Number**: 11800
+**Build Trigger PR Number**: 
 
 # Global list of WI (0)
 
-# Global list of CS (3)
+# Global list of CS (1)
 ### Associated commits  (only shown if CS) 
-* ** ID4d96449752e5ae30236609204ddd21b18899b395**
-  -  **Message:** Re-add the new versions to the test steps
-  -  **Commited by:** rfennell
+* ** ID4a85e47869c6db1b4dc11d7c36ff200bc249470d**
+  -  **Message:** Remove V2 Agent (Node10 execution engine) support for the WIKI related tasks (#1783)
 
-* ** ID42d5db87368d75a3aa638a13c6a65d53ca4acc81**
-  -  **Message:** temp revert of the version to allow pipelines to run before the new version is published
-  -  **Commited by:** rfennell
-
-* ** ID150ab85111db2e053e15f7d107d6927425cce764**
-  -  **Message:** Remove Node10 execution engine
+* Remove support for Node10 execution engine
   -  **Commited by:** rfennell
 
 ---
