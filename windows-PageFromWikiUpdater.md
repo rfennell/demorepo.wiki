@@ -534,4 +534,6 @@ Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.githu
   -  **Commited by:** dependabot[bot]
 
 ---
-Footer
+Footer---
+This is more test that has been added to the end of the file
+message: 'Append from Release - $(Release.ReleaseName)'
