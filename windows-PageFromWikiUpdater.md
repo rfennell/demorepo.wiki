@@ -1,8 +1,4 @@
-[[_TOC_]]
-
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
+Header
 ---
 **Build Number**: 11815
 **Build Trigger PR Number**: 
@@ -68,6 +64,4 @@ Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.githu
   -  **Commited by:** dependabot[bot]
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
