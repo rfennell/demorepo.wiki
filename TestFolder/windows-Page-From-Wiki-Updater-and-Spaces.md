@@ -1,12 +1,37 @@
 Header
 ---
-**Build Number**: 11884
+**Build Number**: 11890
 **Build Trigger PR Number**: 1836
 
 # Global list of WI (0)
 
-# Global list of CS (1)
+# Global list of CS (7)
 ### Associated commits  (only shown if CS) 
+* ** ID6e068a640770ec2725a79d8d2183853b06989250**
+  -  **Message:** Fix script
+  -  **Commited by:** rfennell
+
+* ** ID64311bab4ea6160b5d5968c93541e540a37562d1**
+  -  **Message:** Fix powershell
+  -  **Commited by:** rfennell
+
+* ** ID8594047037cfa9a9984105247e2ccbe13e4d0985**
+  -  **Message:** Extract the build patch
+  -  **Commited by:** rfennell
+
+* ** ID2fa06af54a9027a1b5ab0a0e1ed603f659074bc8**
+  -  **Message:** Alter handling of version
+  -  **Commited by:** rfennell
+
+* ** IDe50bab751895e3edc3f9a46511cf2db27cec61a1**
+  -  **Message:** Pass the version by parts
+  -  **Commited by:** rfennell
+
+* ** ID1bf828b21b8a89c75c58cd1265e651aad0b8983f**
+  -  **Message:** Alter the way the version is set
+Add V2 tests
+  -  **Commited by:** rfennell
+
 * ** ID8647815fa5bb79b267f314de1ae7f22f81786cbd**
   -  **Message:** Package both the V2 and V3 extension
   -  **Commited by:** rfennell
