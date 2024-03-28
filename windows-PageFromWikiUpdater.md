@@ -1,8 +1,4 @@
-[[_TOC_]]
-
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
+Header
 ---
 **Build Number**: 11892
 **Build Trigger PR Number**: 1836
@@ -49,6 +45,4 @@ Add V2 tests
   -  **Commited by:** rfennell
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
