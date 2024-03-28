@@ -1,16 +1,16 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 11893
+**Build Number**: 11894
 **Build Trigger PR Number**: 1836
 
 # Global list of WI (0)
 
-# Global list of CS (10)
+# Global list of CS (11)
 ### Associated commits  (only shown if CS) 
+* ** IDf39b3e582776ecb44fa478c6fbc449f2676ae0df**
+  -  **Message:** Fix the version in manifest
+  -  **Commited by:** rfennell
+
 * ** ID1289a42d0782a0839a9262b870b3edf8ee62b802**
   -  **Message:** Add one test for the V2 updater
   -  **Commited by:** rfennell
@@ -53,6 +53,4 @@ Add V2 tests
   -  **Commited by:** rfennell
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
