@@ -1,12 +1,16 @@
 Header
 ---
-**Build Number**: 11892
+**Build Number**: 11893
 **Build Trigger PR Number**: 1836
 
 # Global list of WI (0)
 
-# Global list of CS (9)
+# Global list of CS (10)
 ### Associated commits  (only shown if CS) 
+* ** ID1289a42d0782a0839a9262b870b3edf8ee62b802**
+  -  **Message:** Add one test for the V2 updater
+  -  **Commited by:** rfennell
+
 * ** ID4ba15a739e58e0735d5fd4b8130d1069de5c0334**
   -  **Message:** Add the folder
   -  **Commited by:** rfennell
