@@ -1,4 +1,8 @@
-Header
+[[_TOC_]]
+
+---
+This is more test that has been added to the end of the file
+message: 'Append from Release - $(Release.ReleaseName)'Header
 ---
 **Build Number**: 11962
 **Build Trigger PR Number**: 1856
