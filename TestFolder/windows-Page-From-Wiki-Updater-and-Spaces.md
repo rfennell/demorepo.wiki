@@ -1,12 +1,16 @@
 Header
 ---
-**Build Number**: 11961
+**Build Number**: 11962
 **Build Trigger PR Number**: 1856
 
 # Global list of WI (0)
 
-# Global list of CS (2)
+# Global list of CS (3)
 ### Associated commits  (only shown if CS) 
+* ** ID4d5e2d4c586a53bf29c5453abc653e4e28b77494**
+  -  **Message:** Fix the git user.name
+  -  **Commited by:** rfennell
+
 * ** ID8f05bd277221f80bbd900d1335c4ad04d1a0e212**
   -  **Message:** Correct V2 version
   -  **Commited by:** rfennell
