@@ -1,17 +1,13 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 12460
-**Build Trigger PR Number**: 2085
+**Build Number**: 12513
+**Build Trigger PR Number**: 2105
 
 # Global list of WI (0)
 
 # Global list of CS (1)
 ### Associated commits  (only shown if CS) 
-* ** IDcda0af92d2a8a29c21d325981f15b49cdaf991bc**
+* ** ID3d976639c98ec068d605196b048ecb8b74c274c2**
   -  **Message:** Bump the npm_and_yarn group across 16 directories with 10 updates
 
 Bumps the npm_and_yarn group with 5 updates in the /Extensions/FileUtilities/XmlFileUpdateTask directory:
@@ -34,7 +30,7 @@ Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/Versio
 | [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
 | [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
 | [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
-| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.98.0&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.5&#x60; |
 
 Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/VersionAngularFileTask directory:
 
@@ -45,7 +41,7 @@ Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/Versio
 | [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
 | [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
 | [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
-| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.98.0&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.5&#x60; |
 
 Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/VersionDotNetCoreAssembliesTask directory:
 
@@ -56,7 +52,7 @@ Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/Versio
 | [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
 | [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
 | [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
-| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.98.0&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.5&#x60; |
 
 Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/VersionIOSPlistManifest directory:
 
@@ -67,7 +63,7 @@ Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/Versio
 | [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
 | [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
 | [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
-| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.98.0&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.5&#x60; |
 
 Bumps the npm_and_yarn group with 4 updates in the /Extensions/Versioning/VersionJSONFileTask directory: [braces](https://github.com/micromatch/braces), [micromatch](https://github.com/micromatch/micromatch), [minimist](https://github.com/minimistjs/minimist) and [cross-spawn](https://github.com/moxystudio/node-cross-spawn).
 Bumps the npm_and_yarn group with 4 updates in the /Extensions/WikiPDFExport/WikiPDFExportTask/WikiPDFExportTaskV3 directory: [braces](https://github.com/micromatch/braces), [minimist](https://github.com/minimistjs/minimist), [serialize-javascript](https://github.com/yahoo/serialize-javascript) and [mocha](https://github.com/mochajs/mocha).
@@ -107,7 +103,7 @@ Bumps the npm_and_yarn group with 5 updates in the /Tools/GetAPIJsonPayloads dir
 | [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.4&#x60; | &#x60;4.0.8&#x60; |
 | [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
 | [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
-| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.98.0&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.5&#x60; |
 
 
 
@@ -171,9 +167,9 @@ Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
 - [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
 - [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-Updates &#x60;webpack&#x60; from 5.76.1 to 5.98.0
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.5
 - [Release notes](https://github.com/webpack/webpack/releases)
-- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.98.0)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.5)
 
 Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
 - [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
@@ -196,9 +192,9 @@ Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
 - [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
 - [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-Updates &#x60;webpack&#x60; from 5.76.1 to 5.98.0
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.5
 - [Release notes](https://github.com/webpack/webpack/releases)
-- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.98.0)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.5)
 
 Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
 - [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
@@ -221,9 +217,9 @@ Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
 - [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
 - [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-Updates &#x60;webpack&#x60; from 5.76.1 to 5.98.0
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.5
 - [Release notes](https://github.com/webpack/webpack/releases)
-- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.98.0)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.5)
 
 Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
 - [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
@@ -246,9 +242,9 @@ Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
 - [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
 - [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-Updates &#x60;webpack&#x60; from 5.76.1 to 5.98.0
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.5
 - [Release notes](https://github.com/webpack/webpack/releases)
-- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.98.0)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.5)
 
 Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
 - [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
@@ -437,244 +433,322 @@ Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
 - [Release notes](https://github.com/yahoo/serialize-javascript/releases)
 - [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
 
-Updates &#x60;webpack&#x60; from 5.76.1 to 5.98.0
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.5
 - [Release notes](https://github.com/webpack/webpack/releases)
-- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.98.0)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.5)
 
 ---
 updated-dependencies:
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: mocha
+  dependency-version: 10.8.2
   dependency-type: direct:development
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: webpack
+  dependency-version: 5.99.5
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: webpack
+  dependency-version: 5.99.5
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: webpack
+  dependency-version: 5.99.5
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: webpack
+  dependency-version: 5.99.5
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: mocha
+  dependency-version: 10.8.2
   dependency-type: direct:development
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: mocha
+  dependency-version: 10.8.2
   dependency-type: direct:development
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: mocha
+  dependency-version: 10.8.2
   dependency-type: direct:development
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: ansi-regex
+  dependency-version: 5.0.1
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimatch
+  dependency-version: 3.1.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: path-parse
+  dependency-version: 1.0.7
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: mocha
+  dependency-version: 10.8.2
   dependency-type: direct:development
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: direct:production
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: mocha
+  dependency-version: 10.8.2
   dependency-type: direct:development
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: cross-spawn
+  dependency-version: 7.0.6
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: braces
+  dependency-version: 3.0.3
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: micromatch
+  dependency-version: 4.0.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: minimist
+  dependency-version: 1.2.8
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: serialize-javascript
+  dependency-version: 6.0.2
   dependency-type: indirect
   dependency-group: npm_and_yarn
 - dependency-name: webpack
+  dependency-version: 5.99.5
   dependency-type: indirect
   dependency-group: npm_and_yarn
 ...
@@ -683,6 +757,4 @@ Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
   -  **Commited by:** dependabot[bot]
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
