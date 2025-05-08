@@ -241,4 +241,6 @@ fixes #2003
   -  **Commited by:** dependabot[bot]
 
 ---
-Footer
+Footer---
+This is more test that has been added to the end of the file
+message: 'Append from Release - $(Release.ReleaseName)'
