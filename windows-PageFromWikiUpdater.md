@@ -1,250 +1,803 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 12534
-**Build Trigger PR Number**: 
+**Build Number**: 12606
+**Build Trigger PR Number**: 2126
 
 # Global list of WI (0)
 
-# Global list of CS (53)
+# Global list of CS (1)
 ### Associated commits  (only shown if CS) 
-* ** ID18c49ce5ec6f6c4d7f96b7a496c1cc7669dc8a43**
-  -  **Message:** Add Node20 support (#2108)
-  -  **Commited by:** rfennell
+* ** ID68a841bbe87de17199c87814324af104cae30531**
+  -  **Message:** Bump the npm_and_yarn group across 16 directories with 11 updates
 
-* ** ID58152990ea60cf8b602addeb4a9c2ac9a9949ac7**
-  -  **Message:** Added Node 20 Support (#2107)
-  -  **Commited by:** rfennell
+Bumps the npm_and_yarn group with 5 updates in the /Extensions/FileUtilities/XmlFileUpdateTask directory:
 
-* ** IDbb127b0ddd8cfa35eb77dc05f1a60a29cf719eb3**
-  -  **Message:** Recursively find consumed artifacts. (#2099)
+| Package | From | To |
+| --- | --- | --- |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.4&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [mocha](https://github.com/mochajs/mocha) | &#x60;10.2.0&#x60; | &#x60;10.8.2&#x60; |
 
-* Recursively find consumed artifacts.
-* Make the recursive checks optional with the default to off 
-* Added documentation
+Bumps the npm_and_yarn group with 4 updates in the /Extensions/Sarif2JUnitConverter/Sarif2JUnitConverterTask directory: [braces](https://github.com/micromatch/braces), [micromatch](https://github.com/micromatch/micromatch), [minimist](https://github.com/minimistjs/minimist) and [cross-spawn](https://github.com/moxystudio/node-cross-spawn).
+Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/VersionAndroidManifest directory:
 
----------
+| Package | From | To |
+| --- | --- | --- |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.9&#x60; |
 
-Co-authored-by: Richard Fennell &lt;richard@blackmarble.co.uk&gt;
-  -  **Commited by:** TurboLed
+Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/VersionAngularFileTask directory:
 
-* ** ID603ff24924686841329925f955747da092d37dc9**
-  -  **Message:** Deprecate the DevLabs task (#2097)
+| Package | From | To |
+| --- | --- | --- |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.9&#x60; |
 
-* Deprecated the DevLabs tasks
-  -  **Commited by:** rfennell
+Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/VersionDotNetCoreAssembliesTask directory:
 
-* ** ID6b983a2181d153ea9719e24d9bceed26892d8266**
-  -  **Message:** Move the tool detection so only done if DACPACs found (#2052)
-  -  **Commited by:** rfennell
+| Package | From | To |
+| --- | --- | --- |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.9&#x60; |
 
-* ** IDc8d4244832e39ef6b92be989be0e4bd324088276**
-  -  **Message:** Adds option to not recurse when searching for files (#2045)
+Bumps the npm_and_yarn group with 6 updates in the /Extensions/Versioning/VersionIOSPlistManifest directory:
 
-* Adds option to not recurse when searching for PSD files
-  -  **Commited by:** rfennell
+| Package | From | To |
+| --- | --- | --- |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.9&#x60; |
 
-* ** ID04f2dc9fed16f2101724572c4f4de7861d7bb1b5**
-  -  **Message:** Add logic to optionally skip DACPAC version and only version SQLPROJ files
+Bumps the npm_and_yarn group with 5 updates in the /Extensions/Versioning/VersionJSONFileTask directory:
 
-* Add logic to optionally skip DACPAC version and only version SQLPROJ files
-* Update supporting files
-  -  **Commited by:** rfennell
+| Package | From | To |
+| --- | --- | --- |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;1.1.11&#x60; | &#x60;1.1.12&#x60; |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
 
-* ** IDfe9bd8c5a6bf4b8e477965b71c8342178185c7b4**
-  -  **Message:** Update YAML tasks to current versions (#2027)
-  -  **Commited by:** rfennell
+Bumps the npm_and_yarn group with 4 updates in the /Extensions/WikiPDFExport/WikiPDFExportTask/WikiPDFExportTaskV3 directory: [braces](https://github.com/micromatch/braces), [minimist](https://github.com/minimistjs/minimist), [serialize-javascript](https://github.com/yahoo/serialize-javascript) and [mocha](https://github.com/mochajs/mocha).
+Bumps the npm_and_yarn group with 4 updates in the /Extensions/WikiPDFExport/WikiPDFExportTask/WikiPDFExportTaskV4 directory: [braces](https://github.com/micromatch/braces), [minimist](https://github.com/minimistjs/minimist), [serialize-javascript](https://github.com/yahoo/serialize-javascript) and [mocha](https://github.com/mochajs/mocha).
+Bumps the npm_and_yarn group with 5 updates in the /Extensions/WikiUpdater/WikiFolderUpdaterTask/WikiFolderUpdaterTaskV2 directory:
 
-* ** IDdca7f0c501d8af357622b14ece8edd3212161571**
-  -  **Message:** add html encoding for project when getting consumed artifacts (#2022)
+| Package | From | To |
+| --- | --- | --- |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [mocha](https://github.com/mochajs/mocha) | &#x60;10.2.0&#x60; | &#x60;10.8.2&#x60; |
 
-resolves #2021
-  -  **Commited by:** FH-Inway
+Bumps the npm_and_yarn group with 3 updates in the /Extensions/WikiUpdater/WikiFolderUpdaterTask/WikiFolderUpdaterTaskV3 directory: [braces](https://github.com/micromatch/braces), [micromatch](https://github.com/micromatch/micromatch) and [cross-spawn](https://github.com/moxystudio/node-cross-spawn).
+Bumps the npm_and_yarn group with 8 updates in the /Extensions/WikiUpdater/WikiUpdaterTask/WikiUpdaterTaskV2 directory:
 
-* ** ID6c6cd2d0e39bbbd530a64329150c100edf736349**
-  -  **Message:** Added guard check for all calls to relations (#2007)
+| Package | From | To |
+| --- | --- | --- |
+| [ansi-regex](https://github.com/chalk/ansi-regex) | &#x60;5.0.0&#x60; | &#x60;5.0.1&#x60; |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
+| [minimatch](https://github.com/isaacs/minimatch) | &#x60;3.0.4&#x60; | &#x60;3.1.2&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.5&#x60; | &#x60;1.2.8&#x60; |
+| [path-parse](https://github.com/jbgutierrez/path-parse) | &#x60;1.0.6&#x60; | &#x60;1.0.7&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [mocha](https://github.com/mochajs/mocha) | &#x60;10.4.0&#x60; | &#x60;10.8.2&#x60; |
 
-fixes #2005
-  -  **Commited by:** rfennell
+Bumps the npm_and_yarn group with 4 updates in the /Extensions/WikiUpdater/WikiUpdaterTask/WikiUpdaterTaskV3 directory: [braces](https://github.com/micromatch/braces), [micromatch](https://github.com/micromatch/micromatch), [minimist](https://github.com/minimistjs/minimist) and [cross-spawn](https://github.com/moxystudio/node-cross-spawn).
+Bumps the npm_and_yarn group with 4 updates in the /Extensions/XplatGenerateReleaseNotes/XplatGenerateReleaseNotesTask directory: [minimist](https://github.com/minimistjs/minimist), [serialize-javascript](https://github.com/yahoo/serialize-javascript), [mocha](https://github.com/mochajs/mocha) and [cross-spawn](https://github.com/moxystudio/node-cross-spawn).
+Bumps the npm_and_yarn group with 5 updates in the /Extensions/YamlGenerator/YamlGeneratorTask directory:
 
-* ** ID8d4dee7352fa6c269c8e048fdfaaa40913a3fc50**
-  -  **Message:** Add a guard method around the scan for related WI incase there are none (#2004)
+| Package | From | To |
+| --- | --- | --- |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;1.1.11&#x60; | &#x60;1.1.12&#x60; |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [cross-spawn](https://github.com/moxystudio/node-cross-spawn) | &#x60;7.0.3&#x60; | &#x60;7.0.6&#x60; |
 
-fixes #2003
-  -  **Commited by:** rfennell
+Bumps the npm_and_yarn group with 6 updates in the /Tools/GetAPIJsonPayloads directory:
 
-* ** ID12908355268534c85ec3a4a18b1346f28d884487**
-  -  **Message:** Make sure the case of the URL parser matches the current URL (#1986)
-  -  **Commited by:** rfennell
+| Package | From | To |
+| --- | --- | --- |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;1.1.11&#x60; | &#x60;1.1.12&#x60; |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.4&#x60; | &#x60;4.0.8&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.6&#x60; | &#x60;1.2.8&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.99.9&#x60; |
 
-* ** IDe18b70666bdac81a9445912dcd9ff92f7d4e571e**
-  -  **Message:** Fixed the link redirect error on dateformatter and lookup_PR_by_LastCommitId (#1981)
-  -  **Commited by:** arulconsultant
 
-* ** ID6d5eaeacf0abdc1483821dbaab192b4f0c54fd32**
-  -  **Message:** add guard clause to skip artifact with missing build associated (#1967)
-  -  **Commited by:** adjurdjevic
 
-* ** ID5d78f0c08e071705ab38598a336cafbd7b950119**
-  -  **Message:** Bump braces (#1911)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** ID9debec99286d1c3bb214c16c8629eb1fa01a3df5**
-  -  **Message:** Bump braces (#1910)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;micromatch&#x60; from 4.0.4 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
 
-* ** IDa98e90015c90dceefd0d1629583c9bb22a997290**
-  -  **Message:** Bump braces (#1913)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
 
-* ** IDf658f67772939b7320e67353a4b962ae0258df3b**
-  -  **Message:** Bump braces (#1912)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
 
-* ** ID1425d6c19d0d7c5089e99d625cda4a88db94fd7a**
-  -  **Message:** Bump @types/node (#1905)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;mocha&#x60; from 10.2.0 to 10.8.2
+- [Release notes](https://github.com/mochajs/mocha/releases)
+- [Changelog](https://github.com/mochajs/mocha/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/mochajs/mocha/compare/v10.2.0...v10.8.2)
 
-* ** ID1f38aee08cb55b46ed13fa1d67fbfb70df47b06a**
-  -  **Message:** Add the ability to exclude subfolders when versioning .NET Core projects (#1909)
-  -  **Commited by:** rfennell
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** ID8d9e6adca8ae0607618e1dfb4691015102ecd8e2**
-  -  **Message:** Bump the dev-dependencies group across 1 directory with 5 updates (#1903)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
 
-* ** ID4307ba7e62cde40540af36d6cc762a90087973d9**
-  -  **Message:** Bump the dev-dependencies group across 1 directory with 4 updates (#1902)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
 
-* ** ID5ef591c8ee699d3616425e192ba062cef604f353**
-  -  **Message:** Bump the dev-dependencies group across 1 directory with 4 updates (#1901)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-* ** ID36ec510c648fd6d946ab10dae71ef4cb143d9ade**
-  -  **Message:** Bump the dev-dependencies group across 1 directory with 5 updates (#1898)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** IDb4958364c4a0f8aeba1f1b3be79f37ccb6931084**
-  -  **Message:** Update readme.md (#1879)
-  -  **Commited by:** NenoLoje
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
 
-* ** ID49813b5637b2bbfd741c6bda28b0643d710a62e6**
-  -  **Message:** Removed the visability rules that cause an issue with AZDO Server 2020 (#1869)
-  -  **Commited by:** rfennell
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
 
-* ** IDca2fc98dedc0ced48df17dcc8bd21ba79bd87a32**
-  -  **Message:** Bump the dev-dependencies group (#1860)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
 
-* ** IDd35b83a4dc7b3e278eb91839c8324c2f669e05e3**
-  -  **Message:** Bump the dev-dependencies group (#1859)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-* ** ID311f2d2f02a21d348f527b6a1a856d914a17691f**
-  -  **Message:** Bump the dev-dependencies group in /Extensions/BuildUpdating/BuildVariableTask with 2 updates (#1854)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.9
+- [Release notes](https://github.com/webpack/webpack/releases)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.9)
 
-* ** ID1b3dd89beb01497b88b64e5809f0a83d1a2f9598**
-  -  **Message:** Fix regression error in V2 of WIKIUpdater prependEntryToOrderFile setting being ignored (#1856)
-  -  **Commited by:** rfennell
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** ID0045ef05229943bba318bde99659a15efa19e87d**
-  -  **Message:** Bump the dev-dependencies group (#1853)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
 
-* ** IDfe5fbee1f97816f465bf53ebbfb7ac35686c3450**
-  -  **Message:** Fix issue so that Git Config user.name is set correctly (#1850)
-  -  **Commited by:** rfennell
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
 
-* ** IDf5aa349c9759a2ab0c1ddcec6514dcce687f69c4**
-  -  **Message:** Bump @types/node (#1842)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
 
-* ** ID839855b338d7460b5d6b2b33d00f7713ef59791d**
-  -  **Message:** Bump @types/node in /Extensions/BuildUpdating/BuildVariableTask (#1840)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-* ** ID7953315aa6e5081d123e6e166659305dfe3a1796**
-  -  **Message:** Bump @types/node (#1843)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.9
+- [Release notes](https://github.com/webpack/webpack/releases)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.9)
 
-* ** ID426b0bd28c96f4ca4f483f9a81637d0c630dc45b**
-  -  **Message:** Update dependabot.yml (#1846)
-  -  **Commited by:** rfennell
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** ID30fca545d0dbce0e00ffcc4a46d697f33c15a001**
-  -  **Message:** Ship both V3 and V4 of the WIKI PDF task in same package (#1839)
-  -  **Commited by:** rfennell
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
 
-* ** ID737916d360455ed21829fa095dd863270bee4b38**
-  -  **Message:** Package both the V2 and V3 extension (#1836)
-  -  **Commited by:** rfennell
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
 
-* ** ID89fd2e7ffd90f028f11374b3a034da7273db2a99**
-  -  **Message:** Update dependabot.yml (#1834)
-  -  **Commited by:** rfennell
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
 
-* ** IDbaf62c2505b2d2919d28bb8a5d7fe27efce24b09**
-  -  **Message:** Bump azure-devops-node-api (#1796)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-* ** IDfb0c6651acc659f98efb4fb23fd18bf095a5eff5**
-  -  **Message:** Bump typescript (#1797)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.9
+- [Release notes](https://github.com/webpack/webpack/releases)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.9)
 
-* ** ID3bb10f00e7839d033125455d21cfd8fb6a36388e**
-  -  **Message:** Bump @types/node (#1798)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** IDbb1f5c9f1e48b95133b80d7009889d03f13543ef**
-  -  **Message:** Bump azure-devops-node-api (#1821)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
 
-* ** IDd4ab4fa1643559ada7fa35027aaa449fab7704c8**
-  -  **Message:** Bump @types/node in /Extensions/BuildUpdating/BuildVariableTask (#1822)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
 
-* ** ID1f74f814b803bdf4275b9a188f9f9d45fd3bf2fc**
-  -  **Message:** Bump typescript in /Extensions/BuildUpdating/BuildVariableTask (#1823)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
 
-* ** ID1d302fc49b9fdc60c42a93d21b76701bf8c05dcd**
-  -  **Message:** Bump typescript (#1825)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-* ** ID12d0849ebe0b820e9a121d715a5ca81f6e040e88**
-  -  **Message:** Bump azure-devops-node-api (#1824)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.9
+- [Release notes](https://github.com/webpack/webpack/releases)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.9)
 
-* ** ID0f84637537966bf2a09474ed2aee2efa91c0f8e9**
-  -  **Message:** Bump @types/node in /Extensions/BuildUpdating/BuildRetensionTask (#1793)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;brace-expansion&#x60; from 1.1.11 to 1.1.12
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
 
-* ** ID64ba5604d5b911e1c449dce3169d5ae546b2c5ba**
-  -  **Message:** Bump azure-devops-node-api (#1792)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** IDe08efc85d6327836770d9a8c88efcd3a1b338053**
-  -  **Message:** Bump del in /Extensions/BuildUpdating/BuildRetensionTask (#1794)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
 
-* ** IDe237308550f0b479b88f1cf6e7d9a6c07aa33099**
-  -  **Message:** Bump typescript in /Extensions/BuildUpdating/BuildRetensionTask (#1795)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
 
-* ** IDc235fc59475ea6947146a03a022f4cb892d9a056**
-  -  **Message:** Bump azure-pipelines-task-lib in /Extensions/WikiUpdater/WikiUpdaterTask (#1787)
-  -  **Commited by:** dependabot[bot]
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
 
-* ** ID1bda4d41a1812c8fe43fb9eb60953c2cc2272f4b**
-  -  **Message:** Bump typescript in /Extensions/WikiUpdater/WikiUpdaterTask (#1788)
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;mocha&#x60; from 10.3.0 to 10.8.2
+- [Release notes](https://github.com/mochajs/mocha/releases)
+- [Changelog](https://github.com/mochajs/mocha/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/mochajs/mocha/compare/v10.2.0...v10.8.2)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;mocha&#x60; from 10.3.0 to 10.8.2
+- [Release notes](https://github.com/mochajs/mocha/releases)
+- [Changelog](https://github.com/mochajs/mocha/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/mochajs/mocha/compare/v10.2.0...v10.8.2)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
+
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;mocha&#x60; from 10.2.0 to 10.8.2
+- [Release notes](https://github.com/mochajs/mocha/releases)
+- [Changelog](https://github.com/mochajs/mocha/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/mochajs/mocha/compare/v10.2.0...v10.8.2)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
+
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
+
+Updates &#x60;ansi-regex&#x60; from 5.0.0 to 5.0.1
+- [Release notes](https://github.com/chalk/ansi-regex/releases)
+- [Commits](https://github.com/chalk/ansi-regex/compare/v5.0.0...v5.0.1)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
+
+Updates &#x60;minimatch&#x60; from 3.0.4 to 3.1.2
+- [Changelog](https://github.com/isaacs/minimatch/blob/main/changelog.md)
+- [Commits](https://github.com/isaacs/minimatch/compare/v3.0.4...v3.1.2)
+
+Updates &#x60;minimist&#x60; from 1.2.5 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
+
+Updates &#x60;path-parse&#x60; from 1.0.6 to 1.0.7
+- [Commits](https://github.com/jbgutierrez/path-parse/commits/v1.0.7)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;mocha&#x60; from 10.4.0 to 10.8.2
+- [Release notes](https://github.com/mochajs/mocha/releases)
+- [Changelog](https://github.com/mochajs/mocha/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/mochajs/mocha/compare/v10.2.0...v10.8.2)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
+
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
+
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
+
+Updates &#x60;minimist&#x60; from 1.2.7 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;mocha&#x60; from 10.3.0 to 10.8.2
+- [Release notes](https://github.com/mochajs/mocha/releases)
+- [Changelog](https://github.com/mochajs/mocha/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/mochajs/mocha/compare/v10.2.0...v10.8.2)
+
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
+
+Updates &#x60;brace-expansion&#x60; from 1.1.11 to 1.1.12
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
+
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
+
+Updates &#x60;cross-spawn&#x60; from 7.0.3 to 7.0.6
+- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.3...v7.0.6)
+
+Updates &#x60;brace-expansion&#x60; from 1.1.11 to 1.1.12
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;micromatch&#x60; from 4.0.4 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.4...4.0.8)
+
+Updates &#x60;minimist&#x60; from 1.2.6 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.6...v1.2.8)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.99.9
+- [Release notes](https://github.com/webpack/webpack/releases)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.99.9)
+
+---
+updated-dependencies:
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: mocha
+  dependency-version: 10.8.2
+  dependency-type: direct:development
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: webpack
+  dependency-version: 5.99.9
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: webpack
+  dependency-version: 5.99.9
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: webpack
+  dependency-version: 5.99.9
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: webpack
+  dependency-version: 5.99.9
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 1.1.12
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: mocha
+  dependency-version: 10.8.2
+  dependency-type: direct:development
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: mocha
+  dependency-version: 10.8.2
+  dependency-type: direct:development
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: mocha
+  dependency-version: 10.8.2
+  dependency-type: direct:development
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: ansi-regex
+  dependency-version: 5.0.1
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimatch
+  dependency-version: 3.1.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: path-parse
+  dependency-version: 1.0.7
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: mocha
+  dependency-version: 10.8.2
+  dependency-type: direct:development
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: direct:production
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: mocha
+  dependency-version: 10.8.2
+  dependency-type: direct:development
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 1.1.12
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: cross-spawn
+  dependency-version: 7.0.6
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 1.1.12
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: webpack
+  dependency-version: 5.99.9
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+...
+
+Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
   -  **Commited by:** dependabot[bot]
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
