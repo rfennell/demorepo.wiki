@@ -95,4 +95,6 @@ fixes #2141
   -  **Commited by:** rfennell
 
 ---
-Footer
+Footer---
+This is more test that has been added to the end of the file
+message: 'Append from Release - $(Release.ReleaseName)'
