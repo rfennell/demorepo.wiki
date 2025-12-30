@@ -1,104 +1,324 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 12724
-**Build Trigger PR Number**: 
+**Build Number**: 12751
+**Build Trigger PR Number**: 2173
 
 # Global list of WI (0)
 
-# Global list of CS (18)
+# Global list of CS (1)
 ### Associated commits  (only shown if CS) 
-* ** IDb6f983664168a727775b005cbf2304a598987114**
-  -  **Message:** NPM package Updates (#2168)
-  -  **Commited by:** rfennell
+* ** IDc1137d47c020a776cd3e0695d85ab61be39871c2**
+  -  **Message:** Bump the npm_and_yarn group across 4 directories with 11 updates
 
-* ** ID43c6c841f3130448dec8c995022b8e3b81b4e83c**
-  -  **Message:** Add support to download a specific version of the AzureDevOps.WikiPDFExport CLI tools (#2167)
+Bumps the npm_and_yarn group with 5 updates in the /Extensions/WikiPDFExport/WikiPDFExportTask/WikiPDFExportTaskV3 directory:
 
-* Add option to download specific version of CLI tool
-* NPM Package Update
-  -  **Commited by:** rfennell
+| Package | From | To |
+| --- | --- | --- |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;1.1.11&#x60; | &#x60;1.1.12&#x60; |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;2.0.1&#x60; | &#x60;2.0.2&#x60; |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [form-data](https://github.com/form-data/form-data) | &#x60;2.5.1&#x60; | &#x60;2.5.5&#x60; |
+| [js-yaml](https://github.com/nodeca/js-yaml) | &#x60;3.14.1&#x60; | &#x60;3.14.2&#x60; |
+| [qs](https://github.com/ljharb/qs) | &#x60;6.11.0&#x60; | &#x60;6.14.1&#x60; |
 
-* ** ID648aad599f7dd47f3722c7894412eca5cb93b598**
-  -  **Message:** Update NPM packages (#2166)
-  -  **Commited by:** rfennell
+Bumps the npm_and_yarn group with 6 updates in the /Extensions/WikiUpdater/WikiFolderUpdaterTask/WikiFolderUpdaterTaskV2 directory:
 
-* ** ID70ce374ac51dc0489ee8a12e3d5da7cec04546eb**
-  -  **Message:** Update NPM packages (#2165)
-  -  **Commited by:** rfennell
+| Package | From | To |
+| --- | --- | --- |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;1.1.11&#x60; | &#x60;1.1.12&#x60; |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;2.0.1&#x60; | &#x60;2.0.2&#x60; |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [form-data](https://github.com/form-data/form-data) | &#x60;2.5.1&#x60; | &#x60;2.5.5&#x60; |
+| [js-yaml](https://github.com/nodeca/js-yaml) | &#x60;3.14.1&#x60; | &#x60;3.14.2&#x60; |
+| [qs](https://github.com/ljharb/qs) | &#x60;6.10.3&#x60; | &#x60;6.14.1&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
 
-* ** ID79c9a67d25f5a6243505e2171b932a4518f2599a**
-  -  **Message:** Remove deprecated &#x27;request&#x27; dependency from XmlFileUpdateTask package.json (#2163)
-  -  **Commited by:** rfennell
+Bumps the npm_and_yarn group with 7 updates in the /Extensions/WikiUpdater/WikiUpdaterTask/WikiUpdaterTaskV2 directory:
 
-* ** ID22d9db3e016f5f4893c7f95b07f644d96a54b266**
-  -  **Message:** General NPM package update (#2162)
+| Package | From | To |
+| --- | --- | --- |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;1.1.11&#x60; | &#x60;1.1.12&#x60; |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;2.0.1&#x60; | &#x60;2.0.2&#x60; |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [js-yaml](https://github.com/nodeca/js-yaml) | &#x60;3.13.1&#x60; | &#x60;3.14.2&#x60; |
+| [minimatch](https://github.com/isaacs/minimatch) | &#x60;3.0.4&#x60; | &#x60;3.1.2&#x60; |
+| [minimist](https://github.com/minimistjs/minimist) | &#x60;1.2.5&#x60; | &#x60;1.2.8&#x60; |
+| [path-parse](https://github.com/jbgutierrez/path-parse) | &#x60;1.0.6&#x60; | &#x60;1.0.7&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.5&#x60; | &#x60;4.0.8&#x60; |
 
-* General NPM package update
-* Update readme to reflect supported tasks
-  -  **Commited by:** rfennell
+Bumps the npm_and_yarn group with 7 updates in the /Tools/GetAPIJsonPayloads directory:
 
-* ** ID02f50cf51a114a504c1a2f104e308841df041578**
-  -  **Message:** General NPM package update (#2161)
-  -  **Commited by:** rfennell
+| Package | From | To |
+| --- | --- | --- |
+| [brace-expansion](https://github.com/juliangruber/brace-expansion) | &#x60;1.1.11&#x60; | &#x60;1.1.12&#x60; |
+| [braces](https://github.com/micromatch/braces) | &#x60;3.0.2&#x60; | &#x60;3.0.3&#x60; |
+| [js-yaml](https://github.com/nodeca/js-yaml) | &#x60;3.14.1&#x60; | &#x60;3.14.2&#x60; |
+| [qs](https://github.com/ljharb/qs) | &#x60;6.10.3&#x60; | &#x60;6.14.1&#x60; |
+| [serialize-javascript](https://github.com/yahoo/serialize-javascript) | &#x60;6.0.0&#x60; | &#x60;6.0.2&#x60; |
+| [micromatch](https://github.com/micromatch/micromatch) | &#x60;4.0.4&#x60; | &#x60;4.0.8&#x60; |
+| [webpack](https://github.com/webpack/webpack) | &#x60;5.76.1&#x60; | &#x60;5.104.1&#x60; |
 
-* ** ID0abb5f5fecacd7d1e616f0e18b47ed5a92b667ca**
-  -  **Message:** Swap shorten URL (#2143)
 
-Swap Bit.Ly to Tiny.URL
-  -  **Commited by:** rfennell
 
-* ** ID71dec799592383b7d6f7159074f1df1c10e02e91**
-  -  **Message:** Make sure all CS and WI API calls get the maximum number of items available (#2142)
+Updates &#x60;brace-expansion&#x60; from 1.1.11 to 1.1.12
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
 
-fixes #2141
-  -  **Commited by:** rfennell
+Updates &#x60;brace-expansion&#x60; from 2.0.1 to 2.0.2
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
 
-* ** IDa87b724863b11291a9b8535d347ae6fbebb6109e**
-  -  **Message:** Expand consumedArtifacts truncated commit messages. (#2120)
-  -  **Commited by:** TurboLed
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** ID81f9366ec7a0b4dbcbdf8f674e63458200b9cbd2**
-  -  **Message:** Add Node 20 Support (#2117)
-  -  **Commited by:** rfennell
+Updates &#x60;form-data&#x60; from 2.5.1 to 2.5.5
+- [Release notes](https://github.com/form-data/form-data/releases)
+- [Changelog](https://github.com/form-data/form-data/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/form-data/form-data/compare/v2.5.1...v2.5.5)
 
-* ** ID420e2a031e23a3f0369423ff4a337507f2190bcb**
-  -  **Message:** Add Node 20 support to XMLFileUpdate (#2116)
-  -  **Commited by:** rfennell
+Updates &#x60;js-yaml&#x60; from 3.14.1 to 3.14.2
+- [Changelog](https://github.com/nodeca/js-yaml/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/nodeca/js-yaml/compare/3.14.1...3.14.2)
 
-* ** IDefdf7a1a6a5ba6808cd9790030bc5f16e289ead8**
-  -  **Message:** Add Node20 Support (#2112)
+Updates &#x60;qs&#x60; from 6.11.0 to 6.14.1
+- [Changelog](https://github.com/ljharb/qs/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/ljharb/qs/compare/v6.11.0...v6.14.1)
 
-* Add Node20 Support
-  -  **Commited by:** rfennell
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
 
-* ** ID2717eb66198b946bfb3429839135bc4c8ff5f11a**
-  -  **Message:** Add Node20 support (#2114)
-  -  **Commited by:** rfennell
+Updates &#x60;brace-expansion&#x60; from 1.1.11 to 1.1.12
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
 
-* ** IDd47e03fbd05269e4807081f9f6518f09ed15057f**
-  -  **Message:** Add Node20 support (#2113)
-  -  **Commited by:** rfennell
+Updates &#x60;brace-expansion&#x60; from 2.0.1 to 2.0.2
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
 
-* ** IDb5df7cf7045e1920970cd9df79bef470520443fa**
-  -  **Message:** Add Node20 support (#2111)
-  -  **Commited by:** rfennell
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
 
-* ** IDb2248cf44f3dba1a16590eeef17bd8e7057de1bf**
-  -  **Message:** Add Node20 support (#2110)
-  -  **Commited by:** rfennell
+Updates &#x60;form-data&#x60; from 2.5.1 to 2.5.5
+- [Release notes](https://github.com/form-data/form-data/releases)
+- [Changelog](https://github.com/form-data/form-data/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/form-data/form-data/compare/v2.5.1...v2.5.5)
 
-* ** ID52f15658a23b425e579885e861942c81ac85a0e5**
-  -  **Message:** Add Node20 support (#2109)
+Updates &#x60;js-yaml&#x60; from 3.14.1 to 3.14.2
+- [Changelog](https://github.com/nodeca/js-yaml/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/nodeca/js-yaml/compare/3.14.1...3.14.2)
 
-* Add Node20 support to all tasks
-* Remove deprecated tasks from CI pipeline
-  -  **Commited by:** rfennell
+Updates &#x60;qs&#x60; from 6.10.3 to 6.14.1
+- [Changelog](https://github.com/ljharb/qs/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/ljharb/qs/compare/v6.11.0...v6.14.1)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.5...4.0.8)
+
+Updates &#x60;brace-expansion&#x60; from 1.1.11 to 1.1.12
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
+
+Updates &#x60;brace-expansion&#x60; from 2.0.1 to 2.0.2
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;js-yaml&#x60; from 3.13.1 to 3.14.2
+- [Changelog](https://github.com/nodeca/js-yaml/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/nodeca/js-yaml/compare/3.14.1...3.14.2)
+
+Updates &#x60;minimatch&#x60; from 3.0.4 to 3.1.2
+- [Changelog](https://github.com/isaacs/minimatch/blob/main/changelog.md)
+- [Commits](https://github.com/isaacs/minimatch/compare/v3.0.4...v3.1.2)
+
+Updates &#x60;minimist&#x60; from 1.2.5 to 1.2.8
+- [Changelog](https://github.com/minimistjs/minimist/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/minimistjs/minimist/compare/v1.2.5...v1.2.8)
+
+Updates &#x60;path-parse&#x60; from 1.0.6 to 1.0.7
+- [Commits](https://github.com/jbgutierrez/path-parse/commits/v1.0.7)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;micromatch&#x60; from 4.0.5 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.5...4.0.8)
+
+Updates &#x60;brace-expansion&#x60; from 1.1.11 to 1.1.12
+- [Release notes](https://github.com/juliangruber/brace-expansion/releases)
+- [Commits](https://github.com/juliangruber/brace-expansion/compare/1.1.11...v1.1.12)
+
+Updates &#x60;braces&#x60; from 3.0.2 to 3.0.3
+- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)
+
+Updates &#x60;js-yaml&#x60; from 3.14.1 to 3.14.2
+- [Changelog](https://github.com/nodeca/js-yaml/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/nodeca/js-yaml/compare/3.14.1...3.14.2)
+
+Updates &#x60;qs&#x60; from 6.10.3 to 6.14.1
+- [Changelog](https://github.com/ljharb/qs/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/ljharb/qs/compare/v6.11.0...v6.14.1)
+
+Updates &#x60;serialize-javascript&#x60; from 6.0.0 to 6.0.2
+- [Release notes](https://github.com/yahoo/serialize-javascript/releases)
+- [Commits](https://github.com/yahoo/serialize-javascript/compare/v6.0.0...v6.0.2)
+
+Updates &#x60;micromatch&#x60; from 4.0.4 to 4.0.8
+- [Release notes](https://github.com/micromatch/micromatch/releases)
+- [Changelog](https://github.com/micromatch/micromatch/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/micromatch/micromatch/compare/4.0.5...4.0.8)
+
+Updates &#x60;webpack&#x60; from 5.76.1 to 5.104.1
+- [Release notes](https://github.com/webpack/webpack/releases)
+- [Changelog](https://github.com/webpack/webpack/blob/main/CHANGELOG.md)
+- [Commits](https://github.com/webpack/webpack/compare/v5.76.1...v5.104.1)
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+updated-dependencies:
+- dependency-name: brace-expansion
+  dependency-version: 1.1.12
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 2.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: form-data
+  dependency-version: 2.5.5
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: js-yaml
+  dependency-version: 3.14.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: qs
+  dependency-version: 6.14.1
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 1.1.12
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 2.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: form-data
+  dependency-version: 2.5.5
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: js-yaml
+  dependency-version: 3.14.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: qs
+  dependency-version: 6.14.1
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 1.1.12
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 2.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: js-yaml
+  dependency-version: 3.14.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimatch
+  dependency-version: 3.1.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: minimist
+  dependency-version: 1.2.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: path-parse
+  dependency-version: 1.0.7
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: brace-expansion
+  dependency-version: 1.1.12
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: braces
+  dependency-version: 3.0.3
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: js-yaml
+  dependency-version: 3.14.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: qs
+  dependency-version: 6.14.1
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: serialize-javascript
+  dependency-version: 6.0.2
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: micromatch
+  dependency-version: 4.0.8
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+- dependency-name: webpack
+  dependency-version: 5.104.1
+  dependency-type: indirect
+  dependency-group: npm_and_yarn
+...
+
+Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+  -  **Commited by:** dependabot[bot]
+
+---
+Footer
