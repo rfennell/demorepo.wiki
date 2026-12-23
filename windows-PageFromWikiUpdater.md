@@ -100,4 +100,6 @@ Update package-lock.json and task.json for Node.js 24 support; modify azure-pipe
   -  **Commited by:** rfennell
 
 ---
-Footer
+Footer---
+This is more test that has been added to the end of the file
+message: 'Append from Release - $(Release.ReleaseName)'
