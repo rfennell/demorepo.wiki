@@ -1,8 +1,4 @@
-[[_TOC_]]
-
----
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
+Header
 ---
 **Build Number**: 13238
 **Build Trigger PR Number**: 2358
@@ -22,6 +18,4 @@ Co-authored-by: copilot-swe-agent[bot] &lt;198982749+Copilot@users.noreply.githu
   -  **Commited by:** rfennell
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
