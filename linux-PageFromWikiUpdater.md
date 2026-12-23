@@ -1,10 +1,6 @@
-[[_TOC_]]
-
+Header
 ---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'Header
----
-**Build Number**: 13238
+**Build Number**: 13239
 **Build Trigger PR Number**: 2358
 
 # Global list of WI (0)
@@ -22,6 +18,4 @@ Co-authored-by: copilot-swe-agent[bot] &lt;198982749+Copilot@users.noreply.githu
   -  **Commited by:** rfennell
 
 ---
-Footer---
-This is more test that has been added to the end of the file
-message: 'Append from Release - $(Release.ReleaseName)'
+Footer
